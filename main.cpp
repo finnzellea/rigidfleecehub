@@ -31,18 +31,45 @@ void factorial_sum() {
     (void)acc;
 }
 
+void sort_small() {
+    int values[4] = {9, 3, 7, 1};
+    for (int i = 0; i < 4; ++i) {
+        for (int j = i + 1; j < 4; ++j) {
+            if (values[j] < values[i]) {
+                int t = values[i];
+                values[i] = values[j];
+                values[j] = t;
+            }
+        }
+    }
+    (void)values[0];
+}
+
+void is_prime() {
+    int n = 97;
+    bool prime = (n > 1);
+    for (int d = 2; d * d <= n; ++d) {
+        if (n % d == 0) { prime = false; break; }
+    }
+    (void)prime;
+}
+
 extern "C" int clever_orbit();
-extern "C" void verdant_bridge();
-extern "C" void prime_boulder();
-extern "C" void misty_signal();
+extern "C" void vivid_marble();
+extern "C" void eager_ripple();
+extern "C" void cobalt_cove();
+extern "C" void lunar_thicket();
 
 int main() {
     sum_squares();
     leading_zeros();
     digit_product();
     factorial_sum();
-    verdant_bridge();
-    prime_boulder();
-    misty_signal();
+    sort_small();
+    is_prime();
+    vivid_marble();
+    eager_ripple();
+    cobalt_cove();
+    lunar_thicket();
     return clever_orbit();
 }
