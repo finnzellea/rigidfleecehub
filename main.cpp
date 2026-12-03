@@ -24,27 +24,6 @@ void digit_product() {
     (void)product;
 }
 
-void factorial_sum() {
-    int acc = 0;
-    int fact = 1;
-    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
-    (void)acc;
-}
-
-void sort_small() {
-    int values[4] = {9, 3, 7, 1};
-    for (int i = 0; i < 4; ++i) {
-        for (int j = i + 1; j < 4; ++j) {
-            if (values[j] < values[i]) {
-                int t = values[i];
-                values[i] = values[j];
-                values[j] = t;
-            }
-        }
-    }
-    (void)values[0];
-}
-
 void is_prime() {
     int n = 97;
     bool prime = (n > 1);
@@ -55,21 +34,19 @@ void is_prime() {
 }
 
 extern "C" int clever_orbit();
-extern "C" void vivid_marble();
-extern "C" void eager_ripple();
-extern "C" void cobalt_cove();
-extern "C" void lunar_thicket();
+extern "C" void hidden_boulder();
+extern "C" void hidden_fjord();
+extern "C" void still_ripple();
+extern "C" void placid_harbor();
 
 int main() {
     sum_squares();
     leading_zeros();
     digit_product();
-    factorial_sum();
-    sort_small();
     is_prime();
-    vivid_marble();
-    eager_ripple();
-    cobalt_cove();
-    lunar_thicket();
+    hidden_boulder();
+    hidden_fjord();
+    still_ripple();
+    placid_harbor();
     return clever_orbit();
 }
